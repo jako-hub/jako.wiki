@@ -1,0 +1,3 @@
+Dando cumplimiento a lo dispuesto en la ley estatutaria 1581 de 2012 ya su decreto reglamentario 1377 de 2013, jako’s hub adopta la presente política para el tratamiento de datos personales, la cual será informada a todos los usuarios de la aplicación Jako. 
+
+De esta manera jako’s hub manifiesta que la información suministrada a la aplicación Jako, será utilizada única y exclusivamente dentro de la aplicación con fines de verificación de la cuenta, con el fin de asegurar que la información de cada persona será accedida solo por la misma.
